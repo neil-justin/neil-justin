@@ -17,22 +17,22 @@
 
 <table align="center" border="0">
   <tr>
-    <td align="center" width="23%">
+    <td align="center" width="25%">
       <h3 align="center">🎓</h3>
       <b>SWE since 2nd year</b><br/>
       <sub>full-time · degree still loading…</sub>
     </td>
-    <td align="center" width="21%">
+    <td align="center" width="20%">
       <h3 align="center">💼</h3>
       <b>Open to work</b><br/>
       <sub>Cavite, PH · he/him</sub>
     </td>
-    <td align="center" width="28%">
+    <td align="center" width="25%">
       <h3 align="center">🔭</h3>
       <b>Currently building</b><br/>
-      <sub><a href="https://github.com/neil-justin/clinic-booking">clinic-booking</a> · my systems lab</sub>
+      <sub><a href="https://github.com/neil-justin/clinic-booking">clinic-booking</a> · systems lab</sub>
     </td>
-    <td align="center" width="28%">
+    <td align="center" width="30%">
       <h3 align="center">🌱</h3>
       <b>Going deeper</b><br/>
       <sub>DDIA 2e · observability · IaC</sub>
