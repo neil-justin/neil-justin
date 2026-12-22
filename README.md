@@ -1,10 +1,11 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=180&section=header&text=Neil%20Justin%20Mallari&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-stack%20SWE%20%C2%B7%20Distributed%20systems%20%26%20observability&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Neil Justin Mallari — Full-stack SWE · Distributed systems & observability" />
+  <img src="assets/banner.svg" width="100%" alt="Neil Justin Mallari — Full-stack SWE · Distributed systems & observability" />
 </div>
 
 **I build full-stack apps — then make sure they keep working.** 🛠️
 
-### 🧑💻 About me
+### 🧑‍💻 About me
+
 - 🎓 Started working **full-time as an SWE in my 2nd year of college** — CS degree still loading…
 - 💼 **Open to work**
 - 🔭 Currently building **[clinic-booking](https://github.com/neil-justin/clinic-booking)**
@@ -12,6 +13,7 @@
 - 📍 Cavite, Philippines · he/him
 
 ### 🛠️ Tech I reach for
+
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -34,9 +36,11 @@
 ![Sentry](https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white)
 
 ### 🚀 Featured project
+
 **[clinic-booking](https://github.com/neil-justin/clinic-booking)** — appointment booking and waitlist for a single clinic; my hands-on lab for distributed systems (DDIA 2e), observability, and IaC.  
 `.NET API` · `Angular web` · `Flutter Android` · `PostgreSQL` · `Redis`
 
 ### 📬 Find me
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-neil--mallari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/neil-mallari/)
 [![Email](https://img.shields.io/badge/Email-neiljustin.mallari%40proton.me-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:neiljustin.mallari@proton.me)
