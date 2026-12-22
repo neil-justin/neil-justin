@@ -29,8 +29,8 @@
     </td>
     <td align="center" width="25%">
       <h3 align="center">🔭</h3>
-      <b>Building <a href="https://github.com/neil-justin/clinic-booking">clinic-booking</a></b><br/>
-      <sub>booking + waitlist · my systems lab</sub>
+      <b>Currently building</b><br/>
+      <sub><a href="https://github.com/neil-justin/clinic-booking">clinic-booking</a> · my systems lab</sub>
     </td>
     <td align="center" width="25%">
       <h3 align="center">🌱</h3>
@@ -78,6 +78,11 @@
 
 <h3 align="center">🚀 Featured project</h3>
 
-> **[clinic-booking](https://github.com/neil-justin/clinic-booking)** — appointment booking and waitlist for a single clinic; my hands-on lab for **distributed systems (DDIA 2e)**, **observability**, and **IaC**.
->
-> `.NET API` · `Angular web` · `Flutter Android` · `PostgreSQL` · `Redis`
+<p align="center">
+  <a href="https://github.com/neil-justin/clinic-booking"><b>clinic-booking</b></a> — appointment booking and waitlist for a single clinic<br/>
+  my hands-on lab for <b>distributed systems (DDIA 2e)</b>, <b>observability</b>, and <b>IaC</b>
+</p>
+
+<p align="center">
+  <code>.NET API</code> · <code>Angular web</code> · <code>Flutter Android</code> · <code>PostgreSQL</code> · <code>Redis</code>
+</p>
